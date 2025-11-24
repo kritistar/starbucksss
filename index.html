@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coffee Hub — Cafeteria Moderna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Coffee Hub</div>
+      <nav class="nav" id="nav">
+        <a href="#">Menu</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sob">Sobre</a>
+        <a href="#contato" class="btn-outline">Peça Online</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Sabores que inspiram o dia</h1>
+          <p>Receitas especiais, grãos selecionados e um espaço para conectar momentos.</p>
+          <div class="hero-cta">
+            <a href="#produtos" class="btn-primary">Ver Menu</a>
+            <a href="#contato" class="btn-ghost">Localizador</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <svg viewBox="0 0 120 120" class="cup-svg" aria-hidden="true" >
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0" stop-color="#f5c27a"/>
+                <stop offset="1" stop-color="#b86b3a"/>
+              </linearGradient>
+            </defs>
+            <rect x="10" y="20" rx="12" ry="12" width="100" height="70" fill="url(#g)" />
+            <ellipse cx="60" cy="30" rx="32" ry="8" fill="#fff3e6" opacity="0.6" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="produtos" class="section container">
+      <h2 class="section-title">Destaques</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media" style="background: linear-gradient(135deg,#e9dcd3,#f6efe7)"></div>
+          <div class="card-body">
+            <h3>Mocha Especial</h3>
+            <p>Chocolate amargo, café expresso e espuma cremosa.</p>
+            <div class="card-foot">
+              <span class="price">R$ 14,50</span>
+              <button class="btn-small">Pedir</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media" style="background: linear-gradient(135deg,#f3e9d9,#fff7ee)"></div>
+          <div class="card-body">
+            <h3>Latte Clássico</h3>
+            <p>Leite vaporizado com café expresso encorpado.</p>
+            <div class="card-foot">
+              <span class="price">R$ 12,00</span>
+              <button class="btn-small">Pedir</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media" style="background: linear-gradient(135deg,#efe6d8,#fff1e1)"></div>
+          <div class="card-body">
+            <h3>Cold Brew</h3>
+            <p>Extraído a frio por 12h, sabor suave e cítrico.</p>
+            <div class="card-foot">
+              <span class="price">R$ 13,00</span>
+              <button class="btn-small">Pedir</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="sob" class="section alt">
+      <div class="container about-inner">
+        <div>
+          <h2>Nossa História</h2>
+          <p>Pequena cafeteria com foco em qualidade, serviço e sustentabilidade. Trabalhamos com produtores conscientes e torrefação artesanal.</p>
+        </div>
+        <form id="newsletter" class="newsletter">
+          <h3>Receba ofertas</h3>
+          <p>Cadastre seu e-mail e receba novidades e promoções.</p>
+          <div class="form-row">
+            <input type="email" id="email" placeholder="seu@exemplo.com" required />
+            <button type="submit" class="btn-primary">Inscrever</button>
+          </div>
+          <p class="muted">Prometemos não enviar spam.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Coffee Hub</div>
+      <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
